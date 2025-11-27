@@ -1,0 +1,108 @@
+@font-face {
+  font-family: netflix;
+  src: url(./netflix-sans-core-variable-full.ttf);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: netflix;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.name {
+  height: 200px;
+  width: 100%;
+  background-color: navy;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  color: white;
+}
+
+
+.name p {
+  color: rgb(217, 217, 217);
+  font-size: 16px;
+}
+
+.about {
+  height: 200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.education {
+  height: fit-content;
+  padding: 20px;
+  width: calc(100% - 100px);
+  background-color: pink;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.education p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  background-color: white;
+  width: calc(100% - 60%);
+}
+
+.education p span {
+  font-weight: bold;
+}
+
+.skills {
+  height: fit-content;
+  padding: 20px;
+  width: calc(100% - 100px);
+  background-color: greenyellow;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.skills p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  background-color: white;
+  width: calc(100% - 60%);
+}
+
+.footer {
+  height: 50px;
+  width: 100%;
+  background-color: navy;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
